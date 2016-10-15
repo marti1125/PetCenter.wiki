@@ -25,3 +25,11 @@ Template
 http://stackoverflow.com/questions/13494078/how-to-do-if-else-in-thymeleaf
 
 http://springinpractice.com/2012/05/11/pagination-and-sorting-with-spring-data-jpa
+
+Cargar Archivos
+
+https://www.mkyong.com/spring-mvc/spring-mvc-file-upload-example/
+
+https://spring.io/guides/gs/uploading-files/
+
+http://www.codejava.net/coding/upload-files-to-database-with-spring-mvc-and-hibernate
